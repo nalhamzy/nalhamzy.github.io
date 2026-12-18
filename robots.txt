@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nalhamzy.github.io/sitemap.xml
+Sitemap: https://nalhamzy.github.io/adhkar/sitemap.xml
+Sitemap: https://nalhamzy.github.io/cryptic/sitemap.xml
+Sitemap: https://nalhamzy.github.io/noor-quran/sitemap.xml
+Sitemap: https://nalhamzy.github.io/baroline/sitemap.xml
+Sitemap: https://nalhamzy.github.io/nabdquran-web/sitemap.xml

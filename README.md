@@ -1,6 +1,7 @@
 # nalhamzy.github.io — root hosting
 
-This is the **apex** GitHub Pages site. Its only job is to serve the
+This is the **apex** GitHub Pages site. `index.html` lists the studio's sites, and
+`robots.txt` names every github.io sitemap so Google can find them. It also serves the
 `app-ads.txt` file at `https://nalhamzy.github.io/app-ads.txt`.
 
 ## Why this file matters
